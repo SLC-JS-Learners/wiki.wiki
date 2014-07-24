@@ -5,3 +5,4 @@
  - [https://github.com/liammclennan/JavaScript-Koans](https://github.com/liammclennan/JavaScript-Koans)
  - [http://blog.bittersweetryan.com/2011/08/learn-some-javascript-completely-on.html](http://blog.bittersweetryan.com/2011/08/learn-some-javascript-completely-on.html)
  - [https://github.com/mrdavidlaing/javascript-koans](https://github.com/mrdavidlaing/javascript-koans)
+ - [Do not click this](http://www.google.com)
