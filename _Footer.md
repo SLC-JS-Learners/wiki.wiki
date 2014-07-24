@@ -1,1 +1,1 @@
-Wiki for members of [http://www.meetup.com/SLC-JS-Learners](http://www.meetup.com/SLC-JS-Learners).
+[WikiWiki](https://github.com/SLC-JS-Learners/wiki/wiki) for members of [http://www.meetup.com/SLC-JS-Learners](http://www.meetup.com/SLC-JS-Learners).
