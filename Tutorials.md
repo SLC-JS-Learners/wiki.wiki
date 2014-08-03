@@ -1,4 +1,5 @@
 ### Javascript specific
+ - [A Smarter Way to Learn JavaScript](http://www.amazon.com/Smarter-Way-Learn-JavaScript-technology-ebook/dp/B00H1W9I6C) book - $17.58 paperback / $5.99 Kindle (readable without Kindle hardware via a [free Kindle app](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000493771)) and [online exercises](http://www.asmarterwaytolearn.com/js/index-of-exercises.html)
  - [How to learn JavaScript Properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
  - [Code School's JavaScript series](https://www.codeschool.com/paths/javascript)
  - [Basic JavaScript for the impatient programmer](http://www.2ality.com/2013/06/basic-javascript.html)
