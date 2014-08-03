@@ -5,5 +5,6 @@
  - [https://github.com/liammclennan/JavaScript-Koans](https://github.com/liammclennan/JavaScript-Koans)
  - [http://blog.bittersweetryan.com/2011/08/learn-some-javascript-completely-on.html](http://blog.bittersweetryan.com/2011/08/learn-some-javascript-completely-on.html)
  - [https://github.com/mrdavidlaing/javascript-koans](https://github.com/mrdavidlaing/javascript-koans)
+ - [https://github.com/rmurphey/js-assessment](https://github.com/rmurphey/js-assessment)
  - [Cloud 9 ide](https://c9.io/)
  - [Cloud 9 koans](https://c9.io/bvfbarten/javascript-koans) - Group version of liammclennan's Javascript-Koans
