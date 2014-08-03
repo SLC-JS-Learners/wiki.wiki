@@ -1,6 +1,7 @@
 ### Javascript specific
  - [How to learn JavaScript Properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
  - [Code School's JavaScript series](https://www.codeschool.com/paths/javascript)
+ - [Basic JavaScript for the impatient programmer](http://www.2ality.com/2013/06/basic-javascript.html)
 
 ### Multi-topic
 
