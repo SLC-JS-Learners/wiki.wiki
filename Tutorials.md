@@ -1,4 +1,5 @@
 ### Javascript specific
+ - [How to learn JavaScript Properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
  - [Code School's JavaScript series](https://www.codeschool.com/paths/javascript)
 
 ### Multi-topic
