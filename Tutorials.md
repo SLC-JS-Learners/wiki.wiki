@@ -14,6 +14,8 @@
 
  - [Test-Driven JavaScript](http://www.learntestdrivenjavascript.com/)
  - [codecademy's HTML & CSS](http://www.codecademy.com/tracks/web)
+ - [codecademy's Make a Website project](http://www.codecademy.com/en/skills/make-a-website/topics/html-elements/html-css-intro)
+ - [codecademy's Make an Interactive Website](http://www.codecademy.com/en/skills/make-an-interactive-website/topics/your-first-program/jquery-introduction)
  - [Code School's Try Git course](https://www.codeschool.com/courses/try-git)
  - [Code School's Git real course](https://www.codeschool.com/courses/git-real)
  - [Code School's HTML/CSS series](https://www.codeschool.com/paths/html-css)
@@ -23,4 +25,16 @@
 
  - [codecademy's jQuery](http://www.codecademy.com/tracks/jquery)
  - [Code School's Discover DevTools](https://www.codeschool.com/courses/discover-devtools)
+ - [Tuts+](http://code.tutsplus.com/)
 
+### JS Frameworks
+ - [Angular](https://docs.angularjs.org/tutorial)
+
+### News
+ - [5 Minutes of Javascript](http://five-js.envylabs.com/) - (weekly podcast)
+ - [JavaScript Weekly](http://javascriptweekly.com/) - (weekly email newsletter)
+ - [HTML5 Weekly](http://html5weekly.com/) - (weekly email newsletter)
+
+### Videos
+ - [YouTube - JavaScript by Douglas Crockford](https://www.youtube.com/results?search_query=douglas+crockford+javascript)
+ - [YouTube - Angular](https://www.youtube.com/results?search_query=angular+js)
