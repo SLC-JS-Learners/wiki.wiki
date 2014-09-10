@@ -4,6 +4,7 @@ Wiki for members of [http://www.meetup.com/SLC-JS-Learners](http://www.meetup.co
 
  - [[July 23 Meeting]]
  - [[Aug 27 Meeting]]
+ - [[Sep 10 Meeting]]
 
 
 ### General References and Resources
