@@ -4,4 +4,6 @@
    - Angular doesn't reload an entire page when links are clicked.  Instead, it retrieves only the the new information it needs. 
 - Highlevel DOM refresher
 - installed http://nodejs.org/, http://yeoman.io/, and https://github.com/yeoman/generator-angular
+  - modified and discussed Angular elements 
+- https://docs.angularjs.org/tutorial
 
