@@ -6,5 +6,5 @@
 - installed http://nodejs.org/, http://yeoman.io/, and https://github.com/yeoman/generator-angular
   - modified and discussed Angular elements 
 - Dan highly recommends - https://docs.angularjs.org/tutorial
-- - http://meanjs.org/
+- framework generator http://meanjs.org/
 
