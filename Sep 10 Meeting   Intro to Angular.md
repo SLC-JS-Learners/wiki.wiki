@@ -5,5 +5,6 @@
 - Highlevel DOM refresher
 - installed http://nodejs.org/, http://yeoman.io/, and https://github.com/yeoman/generator-angular
   - modified and discussed Angular elements 
-- https://docs.angularjs.org/tutorial
+- Dan highly recommends - https://docs.angularjs.org/tutorial
+- - http://meanjs.org/
 
