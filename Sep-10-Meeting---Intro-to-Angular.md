@@ -2,4 +2,5 @@
 - O.C. TannerLabs intro  
 - https://www.codeschool.com/courses/shaping-up-with-angular-js  (Watched the beginning of the first video as a group, with interruptions to further explain topics and answer questions.)
    - Angular doesn't reload an entire page when links are clicked.  Instead, it retrieves only the the new information it needs. 
+ - Highlevel DOM refresher
 
