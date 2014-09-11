@@ -7,4 +7,6 @@
   - modified and discussed Angular elements 
 - Dan highly recommends - https://docs.angularjs.org/tutorial
 - framework generator http://meanjs.org/
+- wesleyfsmith@gmail.com
+- dbtreasure@gmail.com
 
