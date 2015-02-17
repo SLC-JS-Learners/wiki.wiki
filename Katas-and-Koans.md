@@ -1,5 +1,5 @@
-- [https://www.codewars.com/r/pD88uA](https://www.codewars/) - This is what we did during our February 2015 "Back to Basics" meetup.
-- [https://github.com/liammclennan/JavaScript-Koans](https://github.com/liammclennan/JavaScript-Koans) - This is what we did at the end of our very first meeting!
+ - [https://www.codewars.com/r/pD88uA](https://www.codewars/) - This is what we did during our February 2015 "Back to Basics" meetup.
+ - [https://github.com/liammclennan/JavaScript-Koans](https://github.com/liammclennan/JavaScript-Koans) - This is what we did at the end of our very first meeting!
  - [http://codekata.com/](http://codekata.com/)
  - [http://cyber-dojo.org/](http://cyber-dojo.org/)
  - [http://codingdojo.org/](http://codingdojo.org/)
