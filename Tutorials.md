@@ -1,8 +1,17 @@
 ### Javascript specific
  - [A Smarter Way to Learn JavaScript](http://www.amazon.com/Smarter-Way-Learn-JavaScript-technology-ebook/dp/B00H1W9I6C) book - $17.58 paperback / $5.99 Kindle (readable without Kindle hardware via a [free Kindle app](http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000493771)) and [online exercises](http://www.asmarterwaytolearn.com/js/index-of-exercises.html)
- - [How to learn JavaScript Properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
+ - [JavaScript For Cats](http://jsforcats.com/)
+ - [How to learn JavaScript Properly](http://javascriptissexy.com/how-to-learn-javascript-properly/#Resources_for_the_Two_Study_Guides)
+   Axel
  - [Code School's JavaScript series](https://www.codeschool.com/paths/javascript)
  - [Basic JavaScript for the impatient programmer](http://www.2ality.com/2013/06/basic-javascript.html)
+ - [Udacity's JavaScript Basics](https://www.udacity.com/course/ud804)
+ - [Cody Lindley's JavaScript Enlightenment](http://www.javascriptenlightenment.com/JavaScript_Enlightenment.pdf) ((pulp-version from Amazon)[http://www.amazon.com/JavaScript-Enlightenment-Cody-Lindley/dp/1449342884])
+ - [Marijn Haverbeke's Eloquent Javascript](http://eloquentjavascript.net/ ((pulp-version from Amazon)[http://www.amazon.com/Eloquent-JavaScript-Modern-Introduction-Programming/dp/1593275846/])
+ - [Axel Rauschmayer's Speaking JavaScript](http://speakingjs.com/es5/index.html) ((pulp-version)[http://www.amazon.com/Speaking-JavaScript--Depth-Guide-Programmers/dp/1449365035/])
+ - [Udacity's Object-Oriented](https://www.udacity.com/course/ud015)
+ - [Udacity's JavaScript Testing](https://www.udacity.com/course/ud549)
+ - [Udacity's JavaScript Design ](https://www.udacity.com/course/ud989)
 
 ### Multi-topic
 
@@ -29,11 +38,6 @@
 
 ### JS Frameworks
  - [Angular](https://docs.angularjs.org/tutorial)
-
-### News
- - [5 Minutes of Javascript](http://five-js.envylabs.com/) - (weekly podcast)
- - [JavaScript Weekly](http://javascriptweekly.com/) - (weekly email newsletter)
- - [HTML5 Weekly](http://html5weekly.com/) - (weekly email newsletter)
 
 ### Videos
  - [YouTube - JavaScript by Douglas Crockford](https://www.youtube.com/results?search_query=douglas+crockford+javascript)
