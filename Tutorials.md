@@ -34,11 +34,7 @@
 
  - [codecademy's jQuery](http://www.codecademy.com/tracks/jquery)
  - [Code School's Discover DevTools](https://www.codeschool.com/courses/discover-devtools)
- - [Tuts+](http://code.tutsplus.com/)
-
-### JS Frameworks
- - [Angular](https://docs.angularjs.org/tutorial)
+ - [Tuts+](http://code.tutsplus.com/)x
 
 ### Videos
  - [YouTube - JavaScript by Douglas Crockford](https://www.youtube.com/results?search_query=douglas+crockford+javascript)
- - [YouTube - Angular](https://www.youtube.com/results?search_query=angular+js)
