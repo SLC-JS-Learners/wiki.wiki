@@ -1,4 +1,4 @@
- - [https://www.codewars.com/](https://www.codewars/r/pD88uA) - This is what we did during our February 2015 "Back to Basics" meetup.
+ - [https://www.codewars.com/](https://www.codewars.com/r/pD88uA) - This is what we did during our February 2015 "Back to Basics" meetup.
  - [http://www.freecodecamp.com/](http://www.freecodecamp.com/) - Online challenges that lead to portfolio-building projects for non-profit organizations
  - [http://coderbyte.com/](http://coderbyte.com/) - practice programming through  online challenges
  - [https://github.com/liammclennan/JavaScript-Koans](https://github.com/liammclennan/JavaScript-Koans) - This is what we did at the end of our very first meeting!
