@@ -12,6 +12,7 @@ Wiki for members of [http://www.meetup.com/SLC-JS-Learners](http://www.meetup.co
  - [CodeNewbie](http://www.codenewbie.org/) - external site providing a range of language-agnostic resources, including a podcast, discourse forum, and code club
  - [[Katas and Koans]] (wiki page)
  - [[Tutorials]] (wiki page)
+ - [[Games]] (wiki page)
  - [[Tools]] (wiki page)
  - [[Frameworks]] (wiki page)
  - [Mozilla's JavaScript References](https://developer.mozilla.org/en-US/docs/Web/JavaScript) - external site run by Mozilla (also referred to as the MDN, or Mozilla Developer Network)
