@@ -19,8 +19,8 @@ Wiki for members of [http://www.meetup.com/SLC-JS-Learners](http://www.meetup.co
      - [Adventures in Angular](http://devchat.tv/adventures-in-angular)
    - Email Newsletters
      - [JavaScript Weekly](http://javascriptweekly.com/)
-     - [HTML5 Weekly](http://html5weekly.com/)
-- [Node.js, npm, and the cli](node-npm-cli-walkthrough)
+     - [HTML5 Weekly](http://html5weekly.com/)  
+ - [Node.js, npm, and the cli](node-npm-cli-walkthrough)
 
 
 
