@@ -1,11 +1,5 @@
 Wiki for members of [http://www.meetup.com/SLC-JS-Learners](http://www.meetup.com/SLC-JS-Learners).
 
-### Meeting Summaries and Notes
-
- - [[July 23 Meeting]]
- - [[Aug 27 Meeting]]
- - [[Sep 10 Meeting]]
-
 
 ### General References and Resources
 
@@ -26,3 +20,11 @@ Wiki for members of [http://www.meetup.com/SLC-JS-Learners](http://www.meetup.co
    - Email Newsletters
      - [JavaScript Weekly](http://javascriptweekly.com/)
      - [HTML5 Weekly](http://html5weekly.com/)
+- [Node.js, npm, and the cli](node-npm-cli-walkthrough)
+
+
+
+### Meeting Summaries and Notes
+
+ - [[July 23 2014 Meeting]]
+ - [[Aug 27 2014 Meeting]]
